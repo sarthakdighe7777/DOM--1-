@@ -10,17 +10,17 @@ let selectedColor = "red";
 // Single car data object
 const carData = {
     red: {
-        image: "https://di-uploads-pod40.dealerinspire.com/southernteamvolkswagen/uploads/2023/09/DB2023AU01066_web_1600.jpg",
+        image: "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Tiguan/7892/1638859376682/222_kings-red_d02c43.jpg?tr=w-898",
         price: "$134,450",
         colorCode: "red"
     },
     black: {
-        image: "https://images.dealer.com/ddc/vehicles/2026/Volkswagen/Tiguan/SUV/trim_20T_S_459034/color/Deep%20Black%20Pearl-2T2T-18%2C18%2C20-640-en_US.jpg?impolicy=downsize_bkpt&imdensity=1&w=520",
+        image: "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Tiguan/7892/1638859376682/225_deep-black_010709.jpg?tr=w-898",
         price: "$135,900",
         colorCode: "black"
     },
     white: {
-        image: "https://images.carandbike.com/cms/articles/3204458/articles/3204486/Tiguan_Exclusive_Edition_1_2022_12_06_T04_41_38_837_Z_c051fb8390.jpg",
+        image: "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Tiguan/9477/1670243315207/221_Pure-White_bdd0c9.jpg?tr=w-898",
         price: "$133,000",
         colorCode: "#ffffff"
     }
